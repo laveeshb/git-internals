@@ -1,0 +1,12 @@
+This project uses dual licensing:
+
+- Documentation: CC BY-SA 4.0 (see LICENSE-CC-BY-SA-4.0)
+- Code snippets: GPL-2.0 (see LICENSE-GPL-2.0), except where a snippet is
+  taken from a file under a different license, which then applies
+
+Quotations from commit messages, mailing list posts and other sources remain
+the work of their authors and are not covered by these licenses.
+
+Git is a trademark of Software Freedom Conservancy. This project is not
+affiliated with or endorsed by the Git Project, and these licenses grant no
+rights to the name.
