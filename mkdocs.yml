@@ -1,0 +1,75 @@
+site_name: Git Internals
+site_description: Why Git works the way it does, with every claim linked to a commit or mailing list thread
+site_url: https://git-internals.org/
+copyright: Git is a trademark of Software Freedom Conservancy. This site is not affiliated with or endorsed by the Git Project.
+
+theme:
+  name: material
+  icon:
+    logo: material/source-commit
+  favicon: assets/favicon.svg
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+    - search.share
+
+markdown_extensions:
+  - tables
+  - admonition
+  - def_list
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - attr_list
+
+plugins:
+  - search
+
+# Fail the strict build on broken internal links and broken #anchor fragments.
+validation:
+  links:
+    anchors: warn
+    unrecognized_links: warn
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/laveeshb/git-internals
+    - icon: fontawesome/solid/bug
+      link: https://github.com/laveeshb/git-internals/issues
+      name: Issues
+
+extra_css:
+  - stylesheets/extra.css
+
+# Open external links in new tabs
+extra_javascript:
+  - javascripts/external-links.js
+
+nav:
+  - Home: index.md
+  - About:
+    - about.md
+    - Contributing: contributing.md
